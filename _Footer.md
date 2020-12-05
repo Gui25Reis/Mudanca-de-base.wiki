@@ -1,1 +1,1 @@
-teste teste teste
+COPYRIGHT © 2020 KINGS - All rights reserved
