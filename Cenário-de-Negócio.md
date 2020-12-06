@@ -67,7 +67,7 @@ Usuário insere os dados necessários para fazer a conversão de bases.
     </tr>
     <tr>
         <td><b>Nome</b></td>
-        <td>Definir os dados da conversão</td>
+        <td>Inserir dados</td>
     </tr>
     <tr>
         <td><b>Atores</b></td>
