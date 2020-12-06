@@ -8,4 +8,4 @@ Atores   | Processo
 Usuário  | Inserir os dados da conversão
 
 ## Diagrama
-![diagrama Caso de Uso](https://github.com/Gui25Reis/Mudanca-de-base/blob/main/documentacao/_caso-de-uso/Casos%20de%20uso.png)
+![diagrama Caso de Uso](https://github.com/Gui25Reis/Mudanca-de-base/blob/main/documentacao/_caso-de-uso/Casos%20de%20uso%2002.png)
