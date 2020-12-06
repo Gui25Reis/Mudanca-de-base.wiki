@@ -14,7 +14,7 @@ Usuário insere os dados necessários para fazer a conversão de bases.
 
 
 ## Diagrama
-![diagrama cenário de Negócio](https://github.com/Gui25Reis/Mudanca-de-base/blob/main/documentacao/_cen%C3%A1rio-de-neg%C3%B3cio/Inserir%20dados%20OK.png)
+![diagrama cenário de Negócio](https://github.com/Gui25Reis/Mudanca-de-base/blob/main/arquivos/_documentacao/_cen%C3%A1rio-de-neg%C3%B3cio/Inserir%20dados%2002.png)
 
 ## Fluxos
 ### Fluxo Principal
