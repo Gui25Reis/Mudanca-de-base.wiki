@@ -10,6 +10,6 @@ A ideia do projeto veio no 1º semestre do meu curso de Ciência da Computação
 
 ### **O Código**
 
-Nessa última versão do programa tentei focar na programação orientada a objetos [(POO)](https://pt.wikipedia.org/wiki/Programa%C3%A7%C3%A3o_orientada_a_objetos) na linguagem Python, além da criação da Interface Gráfica. A ideia mesmo do programa era um exercício simples pra um exemplo de um projeto real: a criação da documentação, a forma de como foi programado, separação de arquivos de acordo com as classes, organização e comentários no código, entre outros tópicos.
+Nessa última versão do programa tentei focar na programação orientada a objetos [(POO)](https://pt.wikipedia.org/wiki/Programa%C3%A7%C3%A3o_orientada_a_objetos) na linguagem Python, além da criação da Interface Gráfica. A ideia mesmo do exercício foi aproveitar a sua "simplicidade" e fazer como se fosse um projeto real: a criação da documentação, a forma de como foi programado, separação de arquivos de acordo com as classes, organização e comentários no código, entre outros tópicos.
 
 
