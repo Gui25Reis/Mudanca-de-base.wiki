@@ -1,5 +1,5 @@
 # Diagrama
-![diagrama de classes](https://github.com/Gui25Reis/Mudanca-de-base/blob/main/documentacao/_diagrama-de-classe/diagrama_05.png)
+![diagrama de classes](https://github.com/Gui25Reis/Mudanca-de-base/blob/main/arquivos/_documentacao/_diagrama-de-classe/diagrama_05.png)
 
 # Dicionário
 ## Classe Mundan_Base
